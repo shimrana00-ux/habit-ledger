@@ -4,6 +4,8 @@ A simple weekly habit tracker that looks like a paper ledger. One row per
 habit, one circle per day. Tap a circle when you did the thing, tap it again
 if you marked it by mistake.
 
+**Play:** https://shimrana00-ux.github.io/habit-ledger/
+
 ![Habit Ledger demo](demo.svg)
 
 ## What it does
